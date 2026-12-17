@@ -84,6 +84,7 @@ fieldLayouts:
 fs: assets
 handle: documents
 name: Documents
+propagationMethod: custom
 sortOrder: 2
 subpath: documents
 titleTranslationKeyFormat: null
